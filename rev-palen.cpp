@@ -13,7 +13,7 @@ int main()
 	}
 	if(rev==temp){
 		cout<<"NUMBER IS PALENDROM"<<endl;
-	}
+	} 
 	else{
 		cout<<"NUMBER IS NOT PALENDROM"<<endl;
 	}
