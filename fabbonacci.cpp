@@ -12,7 +12,7 @@ int main() {
         else if (i == 2) {
             cout << b << " ";
         } 
-        else {
+        else { 
             sum = a + b;
             cout << sum << " ";
             a = b;
