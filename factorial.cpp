@@ -7,7 +7,7 @@ int main()
 	cout<<"Enter the value of N";
 	cin>>n;
 	for(i=1;i<=n;i++)
-	{
+	{ 
 		mul=mul*i;
 	}
 	cout<<"Factorial of the Number is : "<<mul<<endl;
