@@ -8,7 +8,7 @@ int main(){
 	int temp=n;
 	while(n>0){
 		digit=n%10;
-		rev=(rev*10)+digit;
+		rev=(rev*10)+digit; 
 		n/=10;
 	}
 	
